@@ -10,7 +10,7 @@ const TodoApi = () => {
     const [task, setTask] = useState(""); 
     const [editing, setEditing] = useState(false);
 
-    const API=`https://sece-32rj.onrender.com`;
+    const API=`https://sece-32rj.onrender.com/`;
     useEffect(()=>{
         fetchApi();
     },[]);
