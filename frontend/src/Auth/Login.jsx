@@ -8,7 +8,7 @@ const Login = () => {
     })
 
     const navigate =useNavigate();
-    const API = 'http://localhost:3000'
+    const API = 'https://sece-32rj.onrender.com';
 
 
     const userSchema = z.object({
