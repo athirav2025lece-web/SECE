@@ -8,7 +8,7 @@ const connectDB = require('./config/db');
 
 const io = new Server(server, {
     cors: {
-        origin: 'http://localhost:5173',
+        origin: true,
         // methods: ['GET', 'POST']
         credentials: true
     }
@@ -57,9 +57,9 @@ const connectServer = async () => {
     try {
         await connectDB();
 
-        server.listen(PORT, () => {
+        server.listen(PORT,'0.0.0.0', () => {
             console.log(`Server running on Port : http://localhost:${PORT}`);
-        });
+        })
 
     } catch (err) {
         console.log(err.message);
